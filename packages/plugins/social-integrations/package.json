@@ -1,0 +1,37 @@
+{
+  "name": "@strapi/plugin-social-integrations",
+  "version": "1.0.0",
+  "description": "Social media platform integration and account management for Strapi",
+  "strapi": {
+    "name": "social-integrations",
+    "displayName": "Social Integrations",
+    "description": "Manage social media platform integrations",
+    "kind": "plugin"
+  },
+  "dependencies": {
+    "@strapi/design-system": "^2.0.0-rc.14",
+    "@strapi/icons": "^2.0.0-rc.14",
+    "axios": "^1.6.0",
+    "node-schedule": "^2.1.1"
+  },
+  "peerDependencies": {
+    "@strapi/strapi": "^5.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "styled-components": "^6.0.0"
+  },
+  "author": {
+    "name": "Strapi Solutions"
+  },
+  "maintainers": [
+    {
+      "name": "Strapi Solutions"
+    }
+  ],
+  "engines": {
+    "node": ">=18.0.0 <=22.x.x",
+    "npm": ">=6.0.0"
+  },
+  "license": "MIT"
+}

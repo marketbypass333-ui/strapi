@@ -1,0 +1,59 @@
+openapi: 3.0.0
+info:
+  title: Social Media Management API
+  version: 1.0.0
+  description: API for managing social media posts, accounts, and campaigns.
+
+paths:
+  /social-posts:
+    post:
+      summary: Create and Schedule a Social Post
+      description: Creates a new social media post and schedules it for publication on one or more platforms.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                content:
+                  type: string
+                  description: The main text content of the post.
+                scheduled_at:
+                  type: string
+                  format: date-time
+                  description: The ISO 8601 date-time for scheduled publication.
+                social_accounts:
+                  type: array
+                  items:
+                    type: integer
+                    description: An array of Social Account IDs to publish to.
+      responses:
+        '202':
+          description: Accepted. The post has been successfully scheduled.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SocialMediaPost'
+        '400':
+          description: Bad Request. Invalid input, such as a missing field or invalid account ID.
+
+components:
+  schemas:
+    SocialMediaPost:
+      type: object
+      properties:
+        id:
+          type: integer
+          example: 1
+        content:
+          type: string
+          example: "Check out our new feature on Strapi!"
+        status:
+          type: string
+          enum: [draft, scheduled, published, failed, archived]
+          example: "scheduled"
+        scheduled_at:
+          type: string
+          format: date-time
+          example: "2025-12-01T10:00:00Z"

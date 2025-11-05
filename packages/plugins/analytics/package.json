@@ -1,0 +1,37 @@
+{
+  "name": "@strapi/plugin-analytics",
+  "version": "1.0.0",
+  "description": "Analytics and performance tracking for social media posts",
+  "strapi": {
+    "name": "analytics",
+    "displayName": "Analytics Dashboard",
+    "description": "Track and analyze social media performance",
+    "kind": "plugin"
+  },
+  "dependencies": {
+    "@strapi/design-system": "^2.0.0-rc.14",
+    "@strapi/icons": "^2.0.0-rc.14",
+    "node-cron": "^3.0.3",
+    "chart.js": "^4.4.0"
+  },
+  "peerDependencies": {
+    "@strapi/strapi": "^5.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "styled-components": "^6.0.0"
+  },
+  "author": {
+    "name": "Strapi Solutions"
+  },
+  "maintainers": [
+    {
+      "name": "Strapi Solutions"
+    }
+  ],
+  "engines": {
+    "node": ">=18.0.0 <=22.x.x",
+    "npm": ">=6.0.0"
+  },
+  "license": "MIT"
+}
